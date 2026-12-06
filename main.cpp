@@ -19,6 +19,7 @@
 #include <clocale>
 #include <algorithm>
 #include <stdexcept>
+#include <cctype>
 
 using json = nlohmann::json;
 
@@ -628,7 +629,8 @@ bool stream_request(
     const json& tool_definitions,
     const std::string& api_key,
     StreamState& state,
-    OutputProtocol& protocol
+    OutputProtocol& protocol,
+    bool force_web_search
 ) {
     CURL* curl = curl_easy_init();
 
@@ -655,7 +657,17 @@ bool stream_request(
         !tool_definitions.empty()) {
 
         request["tools"] = tool_definitions;
-        request["tool_choice"] = "auto";
+
+        if (force_web_search) {
+            request["tool_choice"] = {
+                {"type", "function"},
+                {"function", {
+                    {"name", "web_search"}
+                }}
+            };
+        } else {
+            request["tool_choice"] = "auto";
+        }
     }
 
     const std::string body = request.dump();
@@ -825,11 +837,14 @@ bool run_agent(
     const json& tool_definitions,
     ContextManager& context,
     const std::string& api_key,
-    OutputProtocol& protocol
+    OutputProtocol& protocol,
+    bool force_web_search
 ) {
     std::cout << "\nKaoruko > " << std::flush;
 
     int tool_rounds = 0;
+
+    bool force_web_search_next = force_web_search;
 
     while (true) {
 
@@ -844,12 +859,28 @@ bool run_agent(
                 tool_definitions,
                 api_key,
                 state,
-                protocol)) {
+                protocol,
+                force_web_search_next
+            )) {
 
             std::cout << "\n";
             return false;
         }
 
+        if (force_web_search &&
+            state.tool_calls.count(0) == 0 &&
+            state.tool_calls.empty() == false) {
+            // A tool call exists, so no fallback is needed.
+        }
+
+        if (force_web_search &&
+            !state.tool_calls.empty() &&
+            state.raw_content.find("<stream>") == std::string::npos) {
+
+            std::cout << "Searching the web...\n" << std::flush;
+        }
+
+        force_web_search_next = false;
         // ------------------------------------------
         // NO TOOLS: FINAL RESPONSE
         // ------------------------------------------
@@ -1021,6 +1052,52 @@ std::vector<json> resolve_memory_references(
     }
 
     return recalled;
+}
+
+bool should_force_web_search(
+    const std::string& input,
+    const std::vector<json>& recent_history
+) {
+    std::string lower = input;
+
+    std::transform(
+        lower.begin(),
+        lower.end(),
+        lower.begin(),
+        [](unsigned char c) {
+            return static_cast<char>(std::tolower(c));
+        }
+    );
+
+    const std::vector<std::string> triggers = {
+        "web search",
+        "search the web",
+        "search online",
+        "look it up",
+        "look up",
+        "search for",
+        "search about",
+        "find online",
+        "google"
+    };
+
+    bool search_intent = false;
+
+    for (const auto& trigger : triggers) {
+        if (lower.find(trigger) != std::string::npos) {
+            search_intent = true;
+            break;
+        }
+    }
+
+    if (!search_intent)
+        return false;
+
+    // A standalone capability question needs clarification.
+    // If there is an ongoing conversation, use its context
+    // to determine what the user wants searched.
+    return !recent_history.empty() &&
+           recent_history.back().value("role", "") == "assistant";
 }
 
 // ==================================================
@@ -1203,12 +1280,16 @@ int main() {
 
             OutputProtocol protocol;
 
+            const bool force_web_search =
+                should_force_web_search(input, recent_history);
+
             const bool success = run_agent(
                 messages,
                 tool_definitions,
                 context,
                 key,
-                protocol
+                protocol,
+                force_web_search
             );
 
             if (!success)
