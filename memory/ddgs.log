@@ -1,0 +1,25 @@
+Starting DDGS API server on http://127.0.0.1:4479
+Press Ctrl+C to stop
+INFO:     Started server process [18872]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4479 (Press CTRL+C to quit)
+INFO:     127.0.0.1:34152 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54430 - "POST /search/text HTTP/1.1" 200 OK
+WARNING:ddgs.api_server.api:Error in text search: No results found.
+INFO:     127.0.0.1:34358 - "POST /search/text HTTP/1.1" 500 Internal Server Error
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [18872]
+Starting DDGS API server on http://127.0.0.1:4479
+Press Ctrl+C to stop
+INFO:     Started server process [20109]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4479 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51580 - "GET /health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [20109]

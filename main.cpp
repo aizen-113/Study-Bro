@@ -37,7 +37,7 @@ constexpr const char* INPUT_HISTORY =
     "memory/input_history.txt";
 
 constexpr std::size_t RECENT_MESSAGE_LIMIT = 8;
-constexpr int MAX_TOOL_ROUNDS = 8;
+constexpr int MAX_TOOL_ROUNDS = 2;
 
 // ==================================================
 // OUTPUT PROTOCOL
@@ -630,7 +630,7 @@ bool stream_request(
     const std::string& api_key,
     StreamState& state,
     OutputProtocol& protocol,
-    bool force_web_search
+    bool allow_tools
 ) {
     CURL* curl = curl_easy_init();
 
@@ -658,14 +658,11 @@ bool stream_request(
 
         request["tools"] = tool_definitions;
 
-        if (force_web_search) {
-            request["tool_choice"] = {
-                {"type", "function"},
-                {"function", {
-                    {"name", "web_search"}
-                }}
-            };
-        } else {
+        if (allow_tools &&
+            tool_definitions.is_array() &&
+            !tool_definitions.empty()) {
+
+            request["tool_choice"] = "none";
             request["tool_choice"] = "auto";
         }
     }
@@ -838,13 +835,12 @@ bool run_agent(
     ContextManager& context,
     const std::string& api_key,
     OutputProtocol& protocol,
-    bool force_web_search
+    bool allow_tools
 ) {
     std::cout << "\nKaoruko > " << std::flush;
 
     int tool_rounds = 0;
 
-    bool force_web_search_next = force_web_search;
 
     while (true) {
 
@@ -860,27 +856,14 @@ bool run_agent(
                 api_key,
                 state,
                 protocol,
-                force_web_search_next
+                allow_tools && tool_rounds < MAX_TOOL_ROUNDS
             )) {
 
             std::cout << "\n";
             return false;
         }
 
-        if (force_web_search &&
-            state.tool_calls.count(0) == 0 &&
-            state.tool_calls.empty() == false) {
-            // A tool call exists, so no fallback is needed.
-        }
 
-        if (force_web_search &&
-            !state.tool_calls.empty() &&
-            state.raw_content.find("<stream>") == std::string::npos) {
-
-            std::cout << "Searching the web...\n" << std::flush;
-        }
-
-        force_web_search_next = false;
         // ------------------------------------------
         // NO TOOLS: FINAL RESPONSE
         // ------------------------------------------
@@ -911,6 +894,8 @@ bool run_agent(
                         << '\n';
                 }
 
+                
+
                 return false;
             }
         }
@@ -922,10 +907,9 @@ bool run_agent(
         if (tool_rounds >= MAX_TOOL_ROUNDS) {
 
             std::cerr
-                << "\n[Maximum tool-call rounds reached]\n";
+                << "\n[Tool limit reached; requesting final answer]\n";
 
-            protocol.finish();
-            return false;
+            continue;
         }
 
         ++tool_rounds;
@@ -1070,35 +1054,130 @@ bool should_force_web_search(
     );
 
     const std::vector<std::string> triggers = {
-        "web search",
         "search the web",
+        "web search",
         "search online",
         "look it up",
-        "look up",
         "search for",
         "search about",
         "find online",
         "google"
     };
 
-    bool search_intent = false;
-
     for (const auto& trigger : triggers) {
         if (lower.find(trigger) != std::string::npos) {
-            search_intent = true;
-            break;
+            return true;
         }
     }
 
-    if (!search_intent)
-        return false;
-
-    // A standalone capability question needs clarification.
-    // If there is an ongoing conversation, use its context
-    // to determine what the user wants searched.
-    return !recent_history.empty() &&
-           recent_history.back().value("role", "") == "assistant";
+    return false;
 }
+
+// Tools selector
+
+json select_tools_for_input(
+    const json& all_tools,
+    const std::string& input
+) {
+    std::string text = input;
+
+    std::transform(
+        text.begin(),
+        text.end(),
+        text.begin(),
+        [](unsigned char c) {
+            return static_cast<char>(std::tolower(c));
+        }
+    );
+
+    auto contains_any = [&](const std::vector<std::string>& words) {
+        for (const auto& word : words) {
+            if (text.find(word) != std::string::npos)
+                return true;
+        }
+        return false;
+    };
+
+    const bool syllabus =
+        contains_any({
+            "syllabus",
+            "revision list",
+            "topic id",
+            "my physics topics",
+            "my chemistry topics",
+            "my maths topics"
+        });
+
+    const bool web =
+        contains_any({
+            "search the web",
+            "web search",
+            "search online",
+            "look it up",
+            "look up",
+            "find online",
+            "latest news",
+            "current news",
+            "today's news"
+        });
+
+    const bool conversation_memory =
+        contains_any({
+            "previous conversation",
+            "past conversation",
+            "old conversation",
+            "previous chat",
+            "archived conversation",
+            "search my chats"
+        }) ||
+        text.find("#c") != std::string::npos;
+
+    const bool long_term_memory =
+        contains_any({
+            "what do you remember about me",
+            "search my memory",
+            "my saved information",
+            "my stored preferences"
+        });
+
+    const bool save_memory =
+        contains_any({
+            "remember this",
+            "remember that",
+            "save this to memory",
+            "save this information"
+        });
+
+    json selected = json::array();
+
+    for (const auto& tool : all_tools) {
+
+        const std::string name =
+            tool["function"].value("name", "");
+
+        if (
+            (syllabus &&
+                (name == "search_syllabus" ||
+                 name == "get_syllabus_topic")) ||
+
+            (web && name == "web_search") ||
+
+            (conversation_memory &&
+                name == "search_conversation_memories") ||
+
+            (long_term_memory &&
+                name == "search_long_term_memory") ||
+
+            (save_memory &&
+                name == "save_long_term_memory")
+        ) {
+            selected.push_back(tool);
+        }
+    }
+
+    return selected;
+}
+
 
 // ==================================================
 // MAIN
@@ -1168,8 +1247,7 @@ int main() {
         // TOOL DEFINITIONS
         // ------------------------------------------
 
-        const json tool_definitions =
-            tools::definitions();
+        json tool_definitions = tools::definitions();
 
         // ------------------------------------------
         // STARTUP
@@ -1197,13 +1275,28 @@ int main() {
 
             if (!services_started) {
 
-                if (!tools::start_services()) {
-                    std::cerr
-                        << "[Web search unavailable. "
-                        << "Check memory/ddgs.log]\n";
-                }
+                const bool ddgs_available = tools::start_services();
 
                 services_started = true;
+
+                if (!ddgs_available) {
+
+                    std::cerr
+                        << "[Web search disabled for this session. "
+                        << "Check memory/ddgs.log]\n";
+
+                    tool_definitions.erase(
+                        std::remove_if(
+                            tool_definitions.begin(),
+                            tool_definitions.end(),
+                            [](const json& tool) {
+                                return tool.value("function", json::object())
+                                        .value("name", "") == "web_search";
+                            }
+                        ),
+                        tool_definitions.end()
+                    );
+                }
             }
 
             std::string input(raw_input);
@@ -1280,16 +1373,16 @@ int main() {
 
             OutputProtocol protocol;
 
-            const bool force_web_search =
-                should_force_web_search(input, recent_history);
+            json selected_tools =
+                select_tools_for_input(tool_definitions, input);
 
             const bool success = run_agent(
                 messages,
-                tool_definitions,
+                selected_tools,
                 context,
                 key,
                 protocol,
-                force_web_search
+                !selected_tools.empty()
             );
 
             if (!success)
