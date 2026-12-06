@@ -1,0 +1,526 @@
+{
+  "subject": "Mathematics",
+  "class": "XI",
+  "board": "CBSE",
+  "source_map": "Class XI Maths — important topics map supplied in the conversation",
+  "classification_note": "The original level classifications are preserved exactly. time_needed is a separate rough study-time estimate.",
+  "time_needed_guide": {
+    "low": "Short revision block: refresh the idea and solve a few representative questions.",
+    "mid": "Moderate revision block: reconstruct the method and practise several varied questions.",
+    "high": "Long revision block: revisit a difficult or weak area and solve a broader set of questions."
+  },
+  "level_legend": {
+    "M": "Medium",
+    "H": "Hard",
+    "M–H": "Medium–Hard",
+    "F": "Formative-only (as marked in the supplied topic map)"
+  },
+  "units": [
+    {
+      "unit_name": "Unit I — Sets and Functions",
+      "cbse_unit_weightage": "23 / 80 marks",
+      "chapters": [
+        {
+          "chapter_number": 1,
+          "chapter_name": "Sets",
+          "topics": [
+            {
+              "id": "S1",
+              "name": "Three-set Venn diagram problems and cardinality",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "S2",
+              "name": "Set identities and complement-based problems",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "S3",
+              "name": "Multi-condition set problems",
+              "level": "H",
+              "time_needed": "mid"
+            }
+          ]
+        },
+        {
+          "chapter_number": 2,
+          "chapter_name": "Relations and Functions",
+          "topics": [
+            {
+              "id": "RF1",
+              "name": "Determining domain and range of complicated functions",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "RF2",
+              "name": "Domain restrictions in rational and radical functions",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "RF3",
+              "name": "Modulus, signum and greatest integer function graphs",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "RF4",
+              "name": "Domain and range of exponential and logarithmic functions",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "RF5",
+              "name": "Combining functions: sum, difference, product and quotient with domain restrictions",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "RF6",
+              "name": "Composition of functions",
+              "level": "F",
+              "time_needed": "low"
+            }
+          ]
+        },
+        {
+          "chapter_number": 3,
+          "chapter_name": "Trigonometric Functions",
+          "topics": [
+            {
+              "id": "T1",
+              "name": "Compound-angle identities and their applications",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "T2",
+              "name": "Transformation of sums into products and vice versa",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "T3",
+              "name": "Double-angle and triple-angle identities",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "T4",
+              "name": "Domain, range and graphs of trigonometric functions",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "T5",
+              "name": "Complex trigonometric identity manipulation",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "T6",
+              "name": "General solutions of trigonometric equations",
+              "level": "F",
+              "time_needed": "mid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_name": "Unit II — Algebra",
+      "cbse_unit_weightage": "25 / 80 marks",
+      "chapters": [
+        {
+          "chapter_number": 4,
+          "chapter_name": "Complex Numbers and Quadratic Equations",
+          "topics": [
+            {
+              "id": "C1",
+              "name": "Algebraic operations involving complex numbers",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "C2",
+              "name": "Complex numbers represented on the Argand plane",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "C3",
+              "name": "Complex number algebra and geometric interpretation",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "C4",
+              "name": "Polar representation and its applications",
+              "level": "F",
+              "time_needed": "low"
+            },
+            {
+              "id": "C5",
+              "name": "Quadratic equations with complex roots",
+              "level": "F",
+              "time_needed": "low"
+            }
+          ]
+        },
+        {
+          "chapter_number": 5,
+          "chapter_name": "Linear Inequalities",
+          "note": "No separate M/H topic worth targeting under the NCERT-only filter. Basic one-variable inequalities are excluded. Graphical systems of inequalities are formative-only.",
+          "topics": []
+        },
+        {
+          "chapter_number": 6,
+          "chapter_name": "Permutations and Combinations",
+          "topics": [
+            {
+              "id": "PC1",
+              "name": "Multi-stage counting using the fundamental principle",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "PC2",
+              "name": "Arrangements with restrictions",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "PC3",
+              "name": "Selection problems involving combinations",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "PC4",
+              "name": "Mixed selection and arrangement problems",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "PC5",
+              "name": "Interchanging between permutation and combination approaches",
+              "level": "H",
+              "time_needed": "mid"
+            }
+          ]
+        },
+        {
+          "chapter_number": 7,
+          "chapter_name": "Binomial Theorem",
+          "topics": [
+            {
+              "id": "B1",
+              "name": "Coefficient extraction and coefficient comparison",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "B2",
+              "name": "General term and independent term",
+              "level": "F",
+              "time_needed": "low"
+            },
+            {
+              "id": "B3",
+              "name": "Middle term and particular term problems",
+              "level": "F",
+              "time_needed": "low"
+            }
+          ]
+        },
+        {
+          "chapter_number": 8,
+          "chapter_name": "Sequences and Series",
+          "topics": [
+            {
+              "id": "SS1",
+              "name": "Finding GP parameters using given conditions",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "SS2",
+              "name": "Problems involving general term and sum of a GP",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "SS3",
+              "name": "Infinite GP and convergence conditions",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "SS4",
+              "name": "Arithmetic mean and geometric mean relationships",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "SS5",
+              "name": "Inserting means and constructing sequences",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "SS6",
+              "name": "Special summations involving n, n², n³",
+              "level": "F",
+              "time_needed": "mid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_name": "Unit III — Coordinate Geometry",
+      "cbse_unit_weightage": "12 / 80 marks",
+      "chapters": [
+        {
+          "chapter_number": 9,
+          "chapter_name": "Straight Lines",
+          "topics": [
+            {
+              "id": "SL1",
+              "name": "Angle between two lines and related conditions",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "SL2",
+              "name": "Finding equations of lines from combined conditions",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "SL3",
+              "name": "Distance of a point from a line and its applications",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "SL4",
+              "name": "Problems combining different forms of line equations",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "SL5",
+              "name": "Normal form and general equation",
+              "level": "F",
+              "time_needed": "low"
+            }
+          ]
+        },
+        {
+          "chapter_number": 10,
+          "chapter_name": "Conic Sections",
+          "topics": [
+            {
+              "id": "CS1",
+              "name": "Identifying conics from equations and conditions",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "CS2",
+              "name": "Parabola: equation from focus/directrix conditions",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "CS3",
+              "name": "Parabola: focus, vertex, axis and latus rectum problems",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "CS4",
+              "name": "Ellipse: determining equation from given conditions",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "CS5",
+              "name": "Ellipse: foci, vertices and eccentricity problems",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "CS6",
+              "name": "Ellipse: latus rectum and related problems",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "CS7",
+              "name": "Hyperbola: determining equation from given conditions",
+              "level": "H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "CS8",
+              "name": "Hyperbola: foci, vertices and eccentricity problems",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "CS9",
+              "name": "Hyperbola: latus rectum and related problems",
+              "level": "M–H",
+              "time_needed": "low"
+            },
+            {
+              "id": "CS10",
+              "name": "Mixed conic problems involving multiple given conditions",
+              "level": "H",
+              "time_needed": "mid"
+            }
+          ]
+        },
+        {
+          "chapter_number": 11,
+          "chapter_name": "Introduction to Three-Dimensional Geometry",
+          "topics": [
+            {
+              "id": "3D1",
+              "name": "Distance between two points in 3D with coordinate conditions",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "3D2",
+              "name": "Section formula in 3D",
+              "level": "F",
+              "time_needed": "mid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_name": "Unit IV — Calculus",
+      "cbse_unit_weightage": "8 / 80 marks",
+      "chapters": [
+        {
+          "chapter_number": 12,
+          "chapter_name": "Limits and Derivatives",
+          "topics": [
+            {
+              "id": "LD1",
+              "name": "Limits involving algebraic expressions",
+              "level": "M–H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "LD2",
+              "name": "Limits involving trigonometric functions",
+              "level": "H",
+              "time_needed": "high"
+            },
+            {
+              "id": "LD3",
+              "name": "Limit evaluation using factorisation and rationalisation",
+              "level": "M–H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "LD4",
+              "name": "Derivatives from first principles",
+              "level": "H",
+              "time_needed": "high"
+            },
+            {
+              "id": "LD5",
+              "name": "Derivatives of composite functions (chain rule)",
+              "level": "F",
+              "time_needed": "mid"
+            },
+            {
+              "id": "LD6",
+              "name": "Product and quotient rule applications",
+              "level": "M–H",
+              "time_needed": "mid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_name": "Unit V — Statistics and Probability",
+      "cbse_unit_weightage": "12 / 80 marks",
+      "chapters": [
+        {
+          "chapter_number": 13,
+          "chapter_name": "Statistics",
+          "topics": [
+            {
+              "id": "ST1",
+              "name": "Mean deviation of grouped data",
+              "level": "M",
+              "time_needed": "mid"
+            },
+            {
+              "id": "ST2",
+              "name": "Variance of grouped and ungrouped data",
+              "level": "M–H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "ST3",
+              "name": "Standard deviation of grouped and ungrouped data",
+              "level": "M–H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "ST4",
+              "name": "Mixed problems involving measures of dispersion",
+              "level": "H",
+              "time_needed": "high"
+            }
+          ]
+        },
+        {
+          "chapter_number": 14,
+          "chapter_name": "Probability",
+          "topics": [
+            {
+              "id": "P1",
+              "name": "Set-theoretic representation of events",
+              "level": "M",
+              "time_needed": "low"
+            },
+            {
+              "id": "P2",
+              "name": "Mutually exclusive and exhaustive events",
+              "level": "M",
+              "time_needed": "mid"
+            },
+            {
+              "id": "P3",
+              "name": "Compound events involving AND, OR and NOT",
+              "level": "M–H",
+              "time_needed": "mid"
+            },
+            {
+              "id": "P4",
+              "name": "Multi-condition probability problems using the axiomatic approach",
+              "level": "H",
+              "time_needed": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "planning_mode": "revision",
+  "revision_scope_note": "For chapters 1–10 (through Conic Sections), time_needed has been reduced by one level from the previous estimate: high → mid, mid → low, low → low. Original topic IDs, names, and level classifications are unchanged. Chapters after Conic Sections retain their previous time_needed values."
+}

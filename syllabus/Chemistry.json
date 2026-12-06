@@ -1,0 +1,849 @@
+{
+  "subject": "Chemistry",
+  "class": "XI",
+  "academic_session": "2026-27",
+  "time_estimates": {
+    "meaning": "Estimated focused study time for revising or learning the listed topic, including concept recall and a small set of representative questions. These are planning estimates, not official CBSE timings.",
+    "revision_chapters_1_to_6_minutes": {
+      "low": "10-15",
+      "mid": "20-30",
+      "high": "35-45"
+    },
+    "standard_learning_minutes": {
+      "low": "20-30",
+      "mid": "35-50",
+      "high": "55-75"
+    },
+    "estimated_minutes_values": {
+      "revision": {
+        "low": 12,
+        "mid": 25,
+        "high": 40
+      },
+      "standard_learning": {
+        "low": 25,
+        "mid": 42,
+        "high": 65
+      }
+    }
+  },
+  "revision_policy": {
+    "revision_adjustment_applied_to": [
+      "Some Basic Concepts of Chemistry",
+      "Structure of Atom",
+      "Classification of Elements and Periodicity in Properties",
+      "Chemical Bonding and Molecular Structure",
+      "Thermodynamics",
+      "Equilibrium"
+    ],
+    "not_revision_adjusted": {
+      "Redox Reactions": "Currently being taught at school; standard time estimates retained.",
+      "Organic Chemistry — Some Basic Principles and Techniques": "Standard first-learning estimates retained.",
+      "Hydrocarbons": "Standard first-learning estimates retained."
+    }
+  },
+  "units": [
+    {
+      "unit": "Unit I — Some Basic Concepts of Chemistry",
+      "weightage": "7 / 70 marks",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "chapter_number": 1,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "BC1",
+          "name": "Mole concept and multi-step mole conversions",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "BC2",
+          "name": "Stoichiometric calculations involving multiple reactants and products",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "BC3",
+          "name": "Limiting reagent and excess reagent problems",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "BC4",
+          "name": "Empirical and molecular formula determination from composition",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "BC5",
+          "name": "Percentage composition and composition-based calculations",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "BC6",
+          "name": "Purity and percentage yield problems",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "BC7",
+          "name": "Mixed stoichiometry problems involving several concepts",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        }
+      ]
+    },
+    {
+      "unit": "Unit II — Structure of Atom",
+      "weightage": "9 / 70 marks",
+      "chapter": "Structure of Atom",
+      "chapter_number": 2,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "AT1",
+          "name": "Electromagnetic radiation and energy-frequency-wavelength relationships",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "AT2",
+          "name": "Photoelectric effect and Planck's quantum theory applications",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "AT3",
+          "name": "Bohr's model: radius and energy calculations",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "AT4",
+          "name": "Electronic transitions and hydrogen spectral lines",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "AT5",
+          "name": "de Broglie wavelength and matter waves",
+          "level": "M–H",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "AT6",
+          "name": "Heisenberg uncertainty principle and numerical problems",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "AT7",
+          "name": "Quantum numbers and allowed combinations",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "AT8",
+          "name": "Shapes, orientations and nodes of atomic orbitals",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "AT9",
+          "name": "Aufbau principle, Pauli exclusion principle and Hund's rule applications",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "AT10",
+          "name": "Electronic configurations and exceptional configurations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        }
+      ]
+    },
+    {
+      "unit": "Unit III — Classification of Elements and Periodicity",
+      "weightage": "6 / 70 marks",
+      "chapter": "Classification of Elements and Periodicity in Properties",
+      "chapter_number": 3,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "PE1",
+          "name": "Electronic configuration and identification of blocks, periods and groups",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "PE2",
+          "name": "Atomic and ionic radii, including isoelectronic species",
+          "level": "M–H",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "PE3",
+          "name": "Ionisation enthalpy trends and their exceptions",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "PE4",
+          "name": "Successive ionisation enthalpies and their interpretation",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "PE5",
+          "name": "Electron gain enthalpy trends and exceptions",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "PE6",
+          "name": "Electronegativity trends and comparative problems",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "PE7",
+          "name": "Integrated periodic-property comparison and reasoning",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        }
+      ]
+    },
+    {
+      "unit": "Unit IV — Chemical Bonding and Molecular Structure",
+      "weightage": "7 / 70 marks",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "chapter_number": 4,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "CB1",
+          "name": "Lewis structures, formal charge and resonance",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "CB2",
+          "name": "Octet rule exceptions and their explanations",
+          "level": "M–H",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "CB3",
+          "name": "Bond length, bond angle, bond enthalpy and bond order relationships",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "CB4",
+          "name": "Dipole moment, polarity and molecular geometry relationships",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "CB5",
+          "name": "Ionic bonding and lattice enthalpy reasoning",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "CB6",
+          "name": "VSEPR theory and molecular shapes involving lone pairs",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "CB7",
+          "name": "Valence Bond Theory and sigma/pi orbital overlaps",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "CB8",
+          "name": "Hybridisation identification and geometry-based problems",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "CB9",
+          "name": "Molecular Orbital Theory and electronic configurations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "CB10",
+          "name": "MOT bond order and magnetic behaviour of homonuclear diatomic molecules",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "CB11",
+          "name": "Hydrogen bonding and its effects on physical properties",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        }
+      ]
+    },
+    {
+      "unit": "Unit V — Chemical Thermodynamics",
+      "weightage": "9 / 70 marks",
+      "chapter": "Thermodynamics",
+      "chapter_number": 5,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "TH1",
+          "name": "System, surroundings, state functions and path functions",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "TH2",
+          "name": "Work done in expansion and compression of gases",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "TH3",
+          "name": "First law of thermodynamics and sign conventions",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "TH4",
+          "name": "Internal energy, heat and enthalpy relationships",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "TH5",
+          "name": "Heat capacity and specific heat calculations",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "TH6",
+          "name": "Calorimetry and reaction enthalpy calculations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "TH7",
+          "name": "Standard enthalpy of formation, combustion and other reaction enthalpies",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "TH8",
+          "name": "Hess's law and multi-step enthalpy calculations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "TH9",
+          "name": "Bond enthalpy-based reaction calculations",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "TH10",
+          "name": "Entropy and qualitative prediction of spontaneity",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "TH11",
+          "name": "Gibbs free energy and spontaneity conditions",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "TH12",
+          "name": "Temperature dependence of spontaneity using ΔG = ΔH − TΔS",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "TH13",
+          "name": "Relationship between Gibbs energy and equilibrium",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        }
+      ]
+    },
+    {
+      "unit": "Unit VI — Equilibrium",
+      "weightage": "7 / 70 marks",
+      "chapter": "Equilibrium",
+      "chapter_number": 6,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "EQ1",
+          "name": "Dynamic equilibrium and characteristics of equilibrium",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "EQ2",
+          "name": "Equilibrium constant Kc and Kp expressions",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "EQ3",
+          "name": "Homogeneous and heterogeneous equilibrium calculations",
+          "level": "M–H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "EQ4",
+          "name": "Relationship between Kp and Kc",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "EQ5",
+          "name": "Reaction quotient Q and comparison with K",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "EQ6",
+          "name": "Equilibrium calculations involving initial and equilibrium concentrations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "EQ7",
+          "name": "Degree of dissociation and equilibrium calculations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "EQ8",
+          "name": "Le Chatelier's principle and changes in equilibrium conditions",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "EQ9",
+          "name": "Relationship between ΔG, reaction quotient and equilibrium constant",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "EQ10",
+          "name": "Acid and base ionisation constants (Ka and Kb)",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "EQ11",
+          "name": "pH calculations involving strong and weak acids and bases",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "EQ12",
+          "name": "Ionic product of water and relationships between Ka, Kb and Kw",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "EQ13",
+          "name": "Common ion effect and degree of ionisation",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "EQ14",
+          "name": "Buffer solutions and buffer calculations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "EQ15",
+          "name": "Salt hydrolysis and pH of salt solutions",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "EQ16",
+          "name": "Solubility product (Ksp) and solubility calculations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "EQ17",
+          "name": "Common ion effect on solubility and precipitation problems",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        }
+      ]
+    },
+    {
+      "unit": "Unit VII — Redox Reactions",
+      "weightage": "4 / 70 marks",
+      "chapter": "Redox Reactions",
+      "chapter_number": 7,
+      "study_mode": "currently_being_taught",
+      "revision_adjustment_applied": false,
+      "topics": [
+        {
+          "id": "RX1",
+          "name": "Oxidation number determination in complicated compounds and ions",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "RX2",
+          "name": "Identifying oxidising and reducing agents",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "RX3",
+          "name": "Redox reactions through electron transfer",
+          "level": "M",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "RX4",
+          "name": "Balancing equations using the oxidation number method",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "RX5",
+          "name": "Ion-electron method in acidic and basic media",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "RX6",
+          "name": "Disproportionation and comproportionation reactions",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "RX7",
+          "name": "Understanding oxidation and reduction at electrodes",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        }
+      ]
+    },
+    {
+      "unit": "Unit VIII — Organic Chemistry: Some Basic Principles and Techniques",
+      "weightage": "11 / 70 marks",
+      "chapter": "Organic Chemistry — Some Basic Principles and Techniques",
+      "chapter_number": 8,
+      "study_mode": "first_pass",
+      "revision_adjustment_applied": false,
+      "topics": [
+        {
+          "id": "OC1",
+          "name": "Complex IUPAC nomenclature involving multiple functional groups",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OC2",
+          "name": "Structural representations and conversion between different formula types",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "OC3",
+          "name": "Structural isomerism and identification of possible isomers",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OC4",
+          "name": "Geometrical isomerism and stereoisomer identification",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OC5",
+          "name": "Homolytic and heterolytic bond cleavage",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "OC6",
+          "name": "Electrophiles and nucleophiles",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "OC7",
+          "name": "Inductive effect and its applications",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OC8",
+          "name": "Electromeric effect and its applications",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "OC9",
+          "name": "Resonance effect and resonance structures",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OC10",
+          "name": "Hyperconjugation and its applications",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OC11",
+          "name": "Stability order of carbocations, carbanions and free radicals",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OC12",
+          "name": "Fundamental organic reaction mechanisms",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OC13",
+          "name": "Addition, substitution, elimination and rearrangement reactions",
+          "level": "M–H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OC14",
+          "name": "Organic purification methods and separation principles",
+          "level": "M",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "OC15",
+          "name": "Qualitative analysis of elements in organic compounds",
+          "level": "M",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "OC16",
+          "name": "Quantitative analysis and calculations from experimental data",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        }
+      ]
+    },
+    {
+      "unit": "Unit IX — Hydrocarbons",
+      "weightage": "10 / 70 marks",
+      "chapter": "Hydrocarbons",
+      "chapter_number": 9,
+      "study_mode": "first_pass",
+      "revision_adjustment_applied": false,
+      "topics": [
+        {
+          "id": "HC1",
+          "name": "Conformations of ethane: staggered and eclipsed forms",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "HC2",
+          "name": "Free-radical substitution and halogenation of alkanes",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "HC3",
+          "name": "Electrophilic addition reactions of alkenes",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "HC4",
+          "name": "Markovnikov's rule and peroxide effect",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "HC5",
+          "name": "Ozonolysis and oxidative cleavage of alkenes",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "HC6",
+          "name": "Structure determination using alkene reaction products",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "HC7",
+          "name": "Acidity of terminal alkynes and comparison with other hydrocarbons",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "HC8",
+          "name": "Addition reactions of alkynes and their products",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "HC9",
+          "name": "Oxidation and hydration reactions of alkynes",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "HC10",
+          "name": "Benzene structure, resonance and aromatic stability",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "HC11",
+          "name": "Electrophilic substitution mechanisms in benzene",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "HC12",
+          "name": "Nitration, sulphonation, halogenation and Friedel–Crafts reactions",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "HC13",
+          "name": "Multi-step hydrocarbon conversions and reaction prediction",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        }
+      ]
+    }
+  ],
+  "research_basis": [
+    "CBSE Chemistry syllabus 2026-27: official unit scope and unit weightage.",
+    "Current NCERT Class XI Chemistry chapter scope and relative chapter lengths.",
+    "Time estimates are inferred from topic scope and calculation/reasoning load because official sources do not prescribe minutes for individual topics."
+  ]
+}

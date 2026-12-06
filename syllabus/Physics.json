@@ -1,0 +1,1157 @@
+{
+  "subject": "Physics",
+  "class": "XI",
+  "academic_session": "2026-27",
+  "time_estimates": {
+    "meaning": "Estimated focused time for one topic, including concept review or learning and a small set of representative questions. These are practical planning estimates, not official CBSE timings.",
+    "revision_chapters_1_to_9_minutes": {
+      "low": "10-15",
+      "mid": "20-30",
+      "high": "35-45"
+    },
+    "standard_learning_minutes": {
+      "low": "20-30",
+      "mid": "35-50",
+      "high": "55-75"
+    },
+    "estimated_minutes_values": {
+      "revision": {
+        "low": 12,
+        "mid": 25,
+        "high": 40
+      },
+      "first_learning": {
+        "low": 25,
+        "mid": 42,
+        "high": 65
+      }
+    },
+    "estimation_basis": [
+      "Topic breadth and number of linked sub-concepts in the supplied map.",
+      "Calculation, graph, derivation and multi-step problem-solving load.",
+      "Relative chapter teaching-period recommendations in the CBSE Learning Framework for Classes 11-12 Physics (July 2023), which uses 40-minute periods and is based on the 2022-23 curriculum; used only as a broad workload reference, not as a current topic-by-topic time prescription.",
+      "Current NCERT chapter page counts as a rough secondary check on chapter scope."
+    ]
+  },
+  "revision_policy": {
+    "revision_adjustment_applied_to": [
+      "Units and Measurements",
+      "Motion in a Straight Line",
+      "Motion in a Plane",
+      "Laws of Motion",
+      "Work, Energy and Power",
+      "System of Particles and Rotational Motion",
+      "Gravitation",
+      "Mechanical Properties of Solids",
+      "Mechanical Properties of Fluids"
+    ],
+    "first_learning_estimates_retained_for": [
+      "Thermal Properties of Matter",
+      "Thermodynamics",
+      "Kinetic Theory",
+      "Oscillations",
+      "Waves"
+    ],
+    "note": "Chapters 1-9 are treated as revision because the user has already studied them. Chapters 10-14 retain first-learning estimates. Original topic names, IDs and difficulty classifications are preserved."
+  },
+  "sources": [
+    {
+      "title": "CBSE Physics Syllabus, Class XI-XII, 2026-27",
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+      "use": "Current chapter and topic scope, unit grouping and theory marks."
+    },
+    {
+      "title": "CBSE Learning Framework for Classes 11-12 Physics (July 2023)",
+      "url": "https://cbseacademic.nic.in/web_material/Manuals/Physics_LF.pdf",
+      "use": "Relative chapter workload via recommended 40-minute teaching periods; explicitly based on the 2022-23 curriculum, so used only as a broad comparative reference."
+    },
+    {
+      "title": "Class 11 Physics NCERT chapter PDFs and page counts (verified links to NCERT PDFs)",
+      "url": "https://www.learncbse.net/ncert-books/class-11/physics/",
+      "use": "Approximate chapter size as a secondary scope check."
+    }
+  ],
+  "units": [
+    {
+      "unit": "Unit I — Physical World and Measurement",
+      "weightage": "Part of 23 / 70 marks (Units I–III)",
+      "chapter": "Units and Measurements",
+      "chapter_number": 1,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "UM1",
+          "name": "Significant figures and calculations involving multiple operations",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "UM2",
+          "name": "Absolute, relative and percentage errors",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "UM3",
+          "name": "Propagation of errors in mathematical operations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "UM4",
+          "name": "Dimensional formulae of derived physical quantities",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "UM5",
+          "name": "Dimensional analysis and checking equations",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "UM6",
+          "name": "Deriving relationships between physical quantities using dimensions",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "UM7",
+          "name": "Limitations of dimensional analysis",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        }
+      ]
+    },
+    {
+      "unit": "Unit II — Kinematics",
+      "weightage": "Part of 23 / 70 marks (Units I–III)",
+      "chapter": "Motion in a Straight Line",
+      "chapter_number": 2,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "MS1",
+          "name": "Position-time and velocity-time graph interpretation",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MS2",
+          "name": "Motion involving multiple stages and changing acceleration",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MS3",
+          "name": "Calculating displacement and velocity using differentiation and integration",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MS4",
+          "name": "Relative velocity and frame-of-reference problems",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MS5",
+          "name": "Understanding acceleration from slope and area of graphs",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MS6",
+          "name": "Non-uniform motion and variable acceleration",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MS7",
+          "name": "Free-fall problems involving multiple stages",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        }
+      ]
+    },
+    {
+      "unit": "Unit II — Kinematics",
+      "weightage": "Part of 23 / 70 marks (Units I–III)",
+      "chapter": "Motion in a Plane",
+      "chapter_number": 3,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "MP1",
+          "name": "Vector resolution and resultant of multiple vectors",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "MP2",
+          "name": "Dot product and its applications",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MP3",
+          "name": "Cross product and its applications",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MP4",
+          "name": "Relative velocity in two dimensions",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MP5",
+          "name": "Projectile motion: maximum height, range and time of flight",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MP6",
+          "name": "Projectile motion with different initial and final heights",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MP7",
+          "name": "Projectile problems involving geometric constraints",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MP8",
+          "name": "Uniform circular motion: angular velocity, acceleration and velocity relationships",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        }
+      ]
+    },
+    {
+      "unit": "Unit III — Laws of Motion",
+      "weightage": "Part of 23 / 70 marks (Units I–III)",
+      "chapter": "Laws of Motion",
+      "chapter_number": 4,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "LM1",
+          "name": "Free-body diagrams and force analysis of connected bodies",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "LM2",
+          "name": "Newton's laws applied to multiple interacting bodies",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "LM3",
+          "name": "Systems involving strings, pulleys and constraints",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "LM4",
+          "name": "Equilibrium of concurrent forces",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "LM5",
+          "name": "Static friction, limiting friction and kinetic friction",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "LM6",
+          "name": "Friction on inclined planes",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "LM7",
+          "name": "Multiple-body friction problems",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "LM8",
+          "name": "Impulse and change in momentum",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "LM9",
+          "name": "Conservation of linear momentum applications",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "LM10",
+          "name": "Centripetal force and dynamics of circular motion",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "LM11",
+          "name": "Vehicle on level and banked circular roads",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        }
+      ]
+    },
+    {
+      "unit": "Unit IV — Work, Energy and Power",
+      "weightage": "Part of 17 / 70 marks (Units IV–VI)",
+      "chapter": "Work, Energy and Power",
+      "chapter_number": 5,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "WE1",
+          "name": "Work done by variable forces using force-displacement graphs",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "WE2",
+          "name": "Work-energy theorem and multi-stage applications",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "WE3",
+          "name": "Work done by conservative and non-conservative forces",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "WE4",
+          "name": "Spring potential energy and systems involving springs",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "WE5",
+          "name": "Conservation of mechanical energy in complicated systems",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "WE6",
+          "name": "Motion in a vertical circle",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "WE7",
+          "name": "Elastic collisions in one dimension",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "WE8",
+          "name": "Inelastic collisions in one dimension",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "WE9",
+          "name": "Elastic and inelastic collisions in two dimensions",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "WE10",
+          "name": "Power involving variable forces and changing velocity",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        }
+      ]
+    },
+    {
+      "unit": "Unit V — Motion of System of Particles and Rigid Body",
+      "weightage": "Part of 17 / 70 marks (Units IV–VI)",
+      "chapter": "System of Particles and Rotational Motion",
+      "chapter_number": 6,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "RM1",
+          "name": "Centre of mass of a two-particle and multi-particle system",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "RM2",
+          "name": "Centre of mass of a uniform rod and rigid bodies",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "RM3",
+          "name": "Motion of centre of mass and conservation of momentum",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "RM4",
+          "name": "Torque and its relationship with angular acceleration",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "RM5",
+          "name": "Angular momentum and its conservation",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "RM6",
+          "name": "Applications of conservation of angular momentum",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "RM7",
+          "name": "Equilibrium of rigid bodies under multiple forces and torques",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "RM8",
+          "name": "Rotational equations of motion",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "RM9",
+          "name": "Relationship between linear and rotational quantities",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "RM10",
+          "name": "Moment of inertia and radius of gyration",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "RM11",
+          "name": "Moment of inertia of standard geometrical bodies and their applications",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        }
+      ]
+    },
+    {
+      "unit": "Unit VI — Gravitation",
+      "weightage": "Part of 17 / 70 marks (Units IV–VI)",
+      "chapter": "Gravitation",
+      "chapter_number": 7,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "GR1",
+          "name": "Kepler's laws and their mathematical applications",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "GR2",
+          "name": "Gravitational field and force involving multiple masses",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "GR3",
+          "name": "Variation of acceleration due to gravity with altitude",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "GR4",
+          "name": "Variation of acceleration due to gravity with depth",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "GR5",
+          "name": "Gravitational potential and potential energy",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "GR6",
+          "name": "Potential energy of systems involving multiple masses",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "GR7",
+          "name": "Escape velocity and its derivation",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "GR8",
+          "name": "Orbital velocity of satellites",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "GR9",
+          "name": "Energy of an orbiting satellite",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "GR10",
+          "name": "Satellite energy, orbital radius and velocity relationships",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        }
+      ]
+    },
+    {
+      "unit": "Unit VII — Properties of Bulk Matter",
+      "weightage": "Part of 20 / 70 marks (Units VII–IX)",
+      "chapter": "Mechanical Properties of Solids",
+      "chapter_number": 8,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "notes": [
+        "Shear modulus is required as a qualitative idea only in the supplied syllabus map."
+      ],
+      "topics": [
+        {
+          "id": "MSO1",
+          "name": "Stress-strain curves and interpretation",
+          "level": "M–H",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "MSO2",
+          "name": "Young's modulus and extension of wires",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MSO3",
+          "name": "Multiple wires and equivalent elastic behaviour",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MSO4",
+          "name": "Applications of bulk modulus",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MSO5",
+          "name": "Elastic potential energy stored in a stretched wire",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MSO6",
+          "name": "Energy density of stretched materials",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MSO7",
+          "name": "Poisson's ratio and relationships between elastic quantities",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        }
+      ]
+    },
+    {
+      "unit": "Unit VII — Properties of Bulk Matter",
+      "weightage": "Part of 20 / 70 marks (Units VII–IX)",
+      "chapter": "Mechanical Properties of Fluids",
+      "chapter_number": 9,
+      "study_mode": "revision",
+      "revision_adjustment_applied": true,
+      "topics": [
+        {
+          "id": "MF1",
+          "name": "Pressure variation with depth and fluid-column problems",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MF2",
+          "name": "Pascal's law and hydraulic lift/brake applications",
+          "level": "M–H",
+          "time_needed": "low",
+          "estimated_minutes": 12
+        },
+        {
+          "id": "MF3",
+          "name": "Viscosity and viscous force",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MF4",
+          "name": "Stokes' law and terminal velocity",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MF5",
+          "name": "Conditions and applications of terminal velocity",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MF6",
+          "name": "Streamline and turbulent flow, critical velocity",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MF7",
+          "name": "Bernoulli's theorem and its applications",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MF8",
+          "name": "Torricelli's law",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MF9",
+          "name": "Dynamic lift and applications of Bernoulli's principle",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MF10",
+          "name": "Surface energy and surface tension",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MF11",
+          "name": "Angle of contact and capillary rise",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        },
+        {
+          "id": "MF12",
+          "name": "Excess pressure inside a liquid drop",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MF13",
+          "name": "Excess pressure inside a soap bubble",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "MF14",
+          "name": "Combined problems involving surface tension and pressure",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 40
+        }
+      ]
+    },
+    {
+      "unit": "Unit VII — Properties of Bulk Matter",
+      "weightage": "Part of 20 / 70 marks (Units VII–IX)",
+      "chapter": "Thermal Properties of Matter",
+      "chapter_number": 10,
+      "study_mode": "first_learning",
+      "revision_adjustment_applied": false,
+      "topics": [
+        {
+          "id": "TP1",
+          "name": "Thermal expansion of solids and liquids",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "TP2",
+          "name": "Apparent and real expansion of liquids",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "TP3",
+          "name": "Anomalous expansion of water",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "TP4",
+          "name": "Calorimetry and multi-body heat exchange",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "TP5",
+          "name": "Mixture problems involving change of state and latent heat",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "TP6",
+          "name": "Specific heat capacity and heat capacity relationships",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "TP7",
+          "name": "Heat transfer by conduction and thermal conductivity",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "TP8",
+          "name": "Compound conduction problems involving different materials",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "TP9",
+          "name": "Convection and its physical applications",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "TP10",
+          "name": "Thermal radiation and Stefan's law",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "TP11",
+          "name": "Wien's displacement law and blackbody radiation",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        }
+      ]
+    },
+    {
+      "unit": "Unit VIII — Thermodynamics",
+      "weightage": "Part of 20 / 70 marks (Units VII–IX)",
+      "chapter": "Thermodynamics",
+      "chapter_number": 11,
+      "study_mode": "first_learning",
+      "revision_adjustment_applied": false,
+      "topics": [
+        {
+          "id": "TH1",
+          "name": "Internal energy, heat and work relationships",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "TH2",
+          "name": "First law of thermodynamics and sign conventions",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "TH3",
+          "name": "Work done during volume changes using PV graphs",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "TH4",
+          "name": "Isothermal processes and their calculations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "TH5",
+          "name": "Adiabatic processes and their calculations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "TH6",
+          "name": "Comparing isothermal and adiabatic processes",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "TH7",
+          "name": "Cyclic processes and net work calculations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "TH8",
+          "name": "Reversible and irreversible processes",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "TH9",
+          "name": "Thermodynamic state variables and equations of state",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "TH10",
+          "name": "Second law of thermodynamics and its implications",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        }
+      ]
+    },
+    {
+      "unit": "Unit IX — Behaviour of Perfect Gases and Kinetic Theory",
+      "weightage": "Part of 20 / 70 marks (Units VII–IX)",
+      "chapter": "Kinetic Theory",
+      "chapter_number": 12,
+      "study_mode": "first_learning",
+      "revision_adjustment_applied": false,
+      "topics": [
+        {
+          "id": "KT1",
+          "name": "Kinetic theory assumptions and pressure derivation",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "KT2",
+          "name": "Relationship between kinetic energy and temperature",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "KT3",
+          "name": "RMS speed and molecular speed calculations",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "KT4",
+          "name": "Comparing RMS speeds under different conditions",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "KT5",
+          "name": "Degrees of freedom and equipartition of energy",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "KT6",
+          "name": "Specific heat capacities of gases using degrees of freedom",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "KT7",
+          "name": "Mean free path and its physical interpretation",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "KT8",
+          "name": "Avogadro's number and molecular-scale calculations",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 25
+        }
+      ]
+    },
+    {
+      "unit": "Unit X — Oscillations and Waves",
+      "weightage": "10 / 70 marks",
+      "chapter": "Oscillations",
+      "chapter_number": 13,
+      "study_mode": "first_learning",
+      "revision_adjustment_applied": false,
+      "topics": [
+        {
+          "id": "OS1",
+          "name": "Identifying and representing simple harmonic motion mathematically",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "OS2",
+          "name": "Phase, phase difference and displacement equations",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "OS3",
+          "name": "Velocity and acceleration relationships in SHM",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OS4",
+          "name": "SHM and its relationship with uniform circular motion",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OS5",
+          "name": "Spring-mass system and restoring force",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "OS6",
+          "name": "Time period of spring oscillations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OS7",
+          "name": "Energy conservation in SHM",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OS8",
+          "name": "Kinetic and potential energy variations during oscillations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "OS9",
+          "name": "Simple pendulum and derivation of its time period",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        }
+      ]
+    },
+    {
+      "unit": "Unit X — Oscillations and Waves",
+      "weightage": "10 / 70 marks",
+      "chapter": "Waves",
+      "chapter_number": 14,
+      "study_mode": "first_learning",
+      "revision_adjustment_applied": false,
+      "topics": [
+        {
+          "id": "WA1",
+          "name": "Mathematical equation of a progressive wave",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "WA2",
+          "name": "Relationship between wave speed, frequency and wavelength",
+          "level": "M",
+          "time_needed": "low",
+          "estimated_minutes": 25
+        },
+        {
+          "id": "WA3",
+          "name": "Phase difference and displacement of particles in a wave",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "WA4",
+          "name": "Superposition principle and interference of waves",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "WA5",
+          "name": "Reflection and formation of standing waves",
+          "level": "M–H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "WA6",
+          "name": "Nodes and antinodes in standing waves",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "WA7",
+          "name": "Standing waves in stretched strings",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "WA8",
+          "name": "Open organ pipes and their harmonics",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "WA9",
+          "name": "Closed organ pipes and their harmonics",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        },
+        {
+          "id": "WA10",
+          "name": "Comparison of harmonics in open and closed pipes",
+          "level": "H",
+          "time_needed": "mid",
+          "estimated_minutes": 42
+        },
+        {
+          "id": "WA11",
+          "name": "Beats and beat frequency calculations",
+          "level": "H",
+          "time_needed": "high",
+          "estimated_minutes": 65
+        }
+      ]
+    }
+  ]
+}
